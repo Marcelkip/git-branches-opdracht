@@ -1,0 +1,1 @@
+Ik heb geleerd bij Intro tot Devops hoe ik een webserver gebruik. functies zoals: cd, ls, hoe ik files commit, hoe ik branches aanmaak en hoe ik Mergen voorkom. ik heb ook geleerd hoe ik Backups maak van mijn Database en wanneer hij een save ervan maakt.
